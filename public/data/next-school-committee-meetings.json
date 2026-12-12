@@ -703,13 +703,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.eastlongmeadowma.gov/314/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "east longmeadow": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.eastlongmeadowma.gov/314/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "easthampton public schools": {
       "next_meeting": null,
@@ -849,13 +849,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.gardnerk12.org/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "gardner": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.gardnerk12.org/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "gateway regional school district": {
       "next_meeting": null,
@@ -1864,16 +1864,18 @@
       "status": "ok"
     },
     "peabody public schools": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-12",
+      "additional_upcoming": [],
       "checked": "2026-12-12",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "peabody": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-12",
+      "additional_upcoming": [],
       "checked": "2026-12-12",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "pembroke public schools": {
       "next_meeting": null,
@@ -1945,13 +1947,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.provincetown-ma.gov/203/School-Committee-Agendas-Minutes-Archive",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "provincetown": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.provincetown-ma.gov/203/School-Committee-Agendas-Minutes-Archive",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "quincy public schools": {
       "next_meeting": null,
@@ -2757,13 +2759,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://boxfordma.gov/Calendar.aspx?EID=1150",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "boxford": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://boxfordma.gov/Calendar.aspx?EID=1150",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "brewster public schools": {
       "next_meeting": null,
@@ -2853,37 +2855,37 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.doverma.gov/334/School-Committees",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "dover": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.doverma.gov/334/School-Committees",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "eastham public schools": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.eastham-ma.gov/615/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "eastham": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.eastham-ma.gov/615/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "oak bluffs public schools": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://oakbluffsma.gov/Calendar.aspx?EID=377",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "oak bluffs": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://oakbluffsma.gov/Calendar.aspx?EID=377",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "erving public schools": {
       "next_meeting": null,
@@ -2975,37 +2977,37 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.marionma.gov/Calendar.aspx?EID=1483",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "marion": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.marionma.gov/Calendar.aspx?EID=1483",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "mattapoisett school district": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.mattapoisett.gov/328/ORR-District-School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "mattapoisett": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.mattapoisett.gov/328/ORR-District-School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "middleton school district": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.middletonma.gov/399/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "middleton": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.middletonma.gov/399/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "nahant school district": {
       "next_meeting": null,
@@ -3095,25 +3097,25 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.townoforange.org/259/School-Committees",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "orange": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.townoforange.org/259/School-Committees",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "orleans school district": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.town.orleans.ma.us/677/Orleans-School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "orleans": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.town.orleans.ma.us/677/Orleans-School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "pelham school district": {
       "next_meeting": null,
@@ -3323,13 +3325,13 @@
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.truro-ma.gov/559/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "truro": {
       "next_meeting": null,
       "checked": "2026-12-12",
       "source_url": "https://www.truro-ma.gov/559/School-Committee",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "wales school district": {
       "next_meeting": null,
