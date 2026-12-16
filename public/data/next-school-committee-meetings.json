@@ -581,13 +581,13 @@
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://danverspublicschools.org/school-committee/",
-      "status": "no_future_date"
+      "status": "fetch_failed"
     },
     "danvers": {
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://danverspublicschools.org/school-committee/",
-      "status": "no_future_date"
+      "status": "fetch_failed"
     },
     "dartmouth public schools": {
       "next_meeting": null,
@@ -1154,16 +1154,18 @@
       "status": "fetch_failed"
     },
     "lawrence public schools": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-16",
+      "additional_upcoming": [],
       "checked": "2026-12-16",
       "source_url": "https://www.lawrence.k12.ma.us/about/district/school-committee",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "lawrence": {
-      "next_meeting": null,
+      "next_meeting": "2026-12-16",
+      "additional_upcoming": [],
       "checked": "2026-12-16",
       "source_url": "https://www.lawrence.k12.ma.us/about/district/school-committee",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "lee public schools": {
       "next_meeting": null,
@@ -1872,16 +1874,26 @@
       "status": "ok"
     },
     "peabody public schools": {
-      "next_meeting": null,
+      "next_meeting": "2027-01-07",
+      "additional_upcoming": [
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14"
+      ],
       "checked": "2026-12-16",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "peabody": {
-      "next_meeting": null,
+      "next_meeting": "2027-01-07",
+      "additional_upcoming": [
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14"
+      ],
       "checked": "2026-12-16",
       "source_url": "https://peabody.k12.ma.us/calendar",
-      "status": "no_future_date"
+      "status": "ok"
     },
     "pembroke public schools": {
       "next_meeting": null,
@@ -2561,13 +2573,13 @@
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://www.westonschools.org/school-committee/",
-      "status": "no_future_date"
+      "status": "fetch_failed"
     },
     "weston": {
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://www.westonschools.org/school-committee/",
-      "status": "no_future_date"
+      "status": "fetch_failed"
     },
     "westport public schools": {
       "next_meeting": null,
@@ -3473,13 +3485,13 @@
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://warwickma.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "warwick": {
       "next_meeting": null,
       "checked": "2026-12-16",
       "source_url": "https://warwickma.org/school-committee/",
-      "status": "fetch_failed"
+      "status": "no_future_date"
     },
     "old rochester regional school district": {
       "next_meeting": null,
